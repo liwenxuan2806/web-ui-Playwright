@@ -1,0 +1,10 @@
+# Playwright自动化测试框架依赖
+
+# Playwright核心库
+playwright>=1.40.0
+
+# 可选依赖（YAML文件处理）
+pyyaml>=6.0
+
+# 测试报告生成（可选）
+html-testRunner>=1.2.1
